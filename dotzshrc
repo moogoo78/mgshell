@@ -1,8 +1,6 @@
 # OPENSPEC:START
 # OpenSpec shell completions configuration
-fpath=("/home/mg/.zsh/completions" $fpath)
-autoload -Uz compinit
-compinit
+fpath=("$HOME/.zsh/completions" $fpath)
 # OPENSPEC:END
 
 EDITOR='vim'
@@ -44,7 +42,7 @@ bindkey "\e[3~" delete-char
 
 # per-directory history (Ctrl-G toggles global/local)
 # must come after HISTFILE/HISTSIZE/SAVEHIST and `bindkey -v`
-[ -f "$HOME/d/mgshell/per-directory-history.zsh" ] && source "$HOME/d/mgshell/per-directory-history.zsh"
+#[ -f "$HOME/d/mgshell/per-directory-history.zsh" ] && source "$HOME/d/mgshell/per-directory-history.zsh"
 
 setopt AUTO_PUSHD
 
@@ -268,12 +266,12 @@ export NVM_DIR="$HOME/.nvm"
 #source /Users/moogoolee/.docker/init-zsh.sh || true # Added by Docker Desktop
 
 # Added by LM Studio CLI (lms)
-export PATH="$PATH:/home/mg/.lmstudio/bin"
+export PATH="$PATH:$HOME/.lmstudio/bin"
 # End of LM Studio CLI section
 
 
 # bun completions
-[ -s "/home/mg/.bun/_bun" ] && source "/home/mg/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
